@@ -1,0 +1,15 @@
+wwwroot\app.css
+wwwroot\bootstrap\bootstrap.min.css
+wwwroot\bootstrap\bootstrap.min.css.map
+wwwroot\favicon.png
+wwwroot\images\default.png
+wwwroot\images\lawn_leaf.jpg
+wwwroot\images\loading.gif
+wwwroot\images\Logo.png
+wwwroot\js\common.js
+wwwroot\js\notification.js
+D:\Dev Videos\.Net Core\YumBlazor\YumBlazor\wwwroot\js\notification.js
+D:\Dev Videos\.Net Core\YumBlazor\YumBlazor\wwwroot\js\common.js
+D:\Dev Videos\.Net Core\YumBlazor\YumBlazor\wwwroot\bootstrap\bootstrap.min.css.map
+D:\Dev Videos\.Net Core\YumBlazor\YumBlazor\wwwroot\bootstrap\bootstrap.min.css
+D:\Dev Videos\.Net Core\YumBlazor\YumBlazor\wwwroot\app.css
